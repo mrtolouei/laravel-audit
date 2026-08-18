@@ -1,0 +1,57 @@
+{
+  "name": "mrtolouei/laravel-audit",
+  "description": "A lightweight and framework-native audit log package for Laravel applications.",
+  "keywords": [
+    "laravel",
+    "laravel-package",
+    "audit",
+    "audit-log",
+    "activity-log",
+    "activity",
+    "model-audit",
+    "model-history",
+    "change-log",
+    "eloquent",
+    "logging"
+  ],
+  "type": "library",
+  "minimum-stability": "stable",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Ali Tolouei",
+      "email": "mrtolouei.com@gmail.com"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/mrtolouei/laravel-audit/issues",
+    "source": "https://github.com/mrtolouei/laravel-audit"
+  },
+  "require": {
+    "php": "^8.2",
+    "illuminate/database": "^12.0|^13.0",
+    "illuminate/support": "^12.0|^13.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^10.0|^11.0",
+    "phpunit/phpunit": "^11.5|^12.0|^13.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "MrTolouei\\LaravelAudit\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "MrTolouei\\LaravelAudit\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "MrTolouei\\LaravelAudit\\LaravelAuditServiceProvider"
+      ],
+      "aliases": {}
+    }
+  }
+}
